@@ -1,0 +1,52 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="173" y1="161" x2="702" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4A514E"/>
+      <stop offset="1" stop-color="#161918"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(334 258) rotate(44.7748) scale(227.403 146.488)">
+      <stop stop-color="#8A9490" stop-opacity="0.68"/>
+      <stop offset="1" stop-color="#8A9490" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="metal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 586) rotate(90) scale(218 218)">
+      <stop stop-color="#D7B68A"/>
+      <stop offset="0.68" stop-color="#B88B58"/>
+      <stop offset="1" stop-color="#7A5733"/>
+    </radialGradient>
+    <filter id="shadow" x="73" y="87" width="753" height="748" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="30"/>
+      <feGaussianBlur stdDeviation="28"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.130208 0 0 0 0 0.0890258 0 0 0 0 0.0579427 0 0 0 0.38 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="451" cy="786" rx="258" ry="53" fill="#1B1713" fill-opacity="0.22"/>
+
+  <g filter="url(#shadow)">
+    <path d="M188 308C188 221.843 257.843 152 344 152H556C642.157 152 712 221.843 712 308V514C712 657.594 595.594 774 452 774H448C304.406 774 188 657.594 188 514V308Z" fill="url(#bg)"/>
+    <path d="M188 308C188 221.843 257.843 152 344 152H556C642.157 152 712 221.843 712 308V514C712 657.594 595.594 774 452 774H448C304.406 774 188 657.594 188 514V308Z" fill="url(#shine)"/>
+    <path d="M223 338C223 267.86 279.86 211 350 211H550C620.14 211 677 267.86 677 338V507C677 631.264 576.264 732 452 732H448C323.736 732 223 631.264 223 507V338Z" stroke="white" stroke-opacity="0.08" stroke-width="2"/>
+
+    <path d="M276 197C276 156.697 308.697 124 349 124H555C595.303 124 628 156.697 628 197V219C628 240.539 610.539 258 589 258H315C293.461 258 276 240.539 276 219V197Z" fill="#272B2A"/>
+    <rect x="329" y="164" width="31" height="86" rx="15.5" fill="#0B0D0D"/>
+    <rect x="384" y="164" width="31" height="86" rx="15.5" fill="#0B0D0D"/>
+    <rect x="439" y="164" width="31" height="86" rx="15.5" fill="#0B0D0D"/>
+    <rect x="494" y="164" width="31" height="86" rx="15.5" fill="#0B0D0D"/>
+    <rect x="549" y="164" width="31" height="86" rx="15.5" fill="#0B0D0D"/>
+
+    <circle cx="450" cy="520" r="228" fill="url(#metal)"/>
+    <circle cx="450" cy="520" r="228" stroke="#F1DDC2" stroke-opacity="0.22" stroke-width="4"/>
+    <circle cx="450" cy="520" r="184" fill="#202322"/>
+    <circle cx="450" cy="520" r="82" fill="#181A1A"/>
+    <circle cx="450" cy="520" r="46" fill="#0B0C0C"/>
+
+    <path d="M628 627C643 609 651 585 651 559C651 549.611 649.967 540.464 648 531.667L671 528C673.613 538.245 675 548.98 675 560C675 592.374 663.018 621.95 641.231 644.546L628 627Z" fill="#7C5732"/>
+    <text x="450" y="335" fill="#F7EEE3" font-family="Georgia, serif" font-size="28" text-anchor="middle">BELL LINE</text>
+    <text x="450" y="365" fill="#D8C7B2" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" letter-spacing="3">CONNECTED THROUGH THE WEB</text>
+  </g>
+</svg>

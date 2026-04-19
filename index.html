@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rotary Telephone</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="phone-stage" aria-label="Rotary phone dialer">
+        <div class="phone-illustration">
+          <img
+            id="phoneImage"
+            class="phone-base-image"
+            src="./telephone-photo.jpg"
+            alt="Old rotary telephone"
+          />
+
+          <div class="dial-overlay">
+            <div id="dial" class="rotary-dial" aria-hidden="true">
+              <div id="dialFace" class="dial-face"></div>
+            </div>
+          </div>
+
+          <output id="numberDisplay" class="number-display" aria-label="Dialed number">
+          </output>
+          <div class="phone-actions">
+            <button id="callButton" class="call-button" type="button">Call</button>
+          </div>
+          <p id="statusText" class="status-text" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <template id="dialDigitTemplate">
+      <button class="dial-digit" type="button"></button>
+    </template>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
